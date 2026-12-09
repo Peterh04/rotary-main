@@ -6,6 +6,7 @@ import Projects from "./pages/Projects.jsx";
 import News from "./pages/News.jsx";
 import Gallery from "./pages/Gallery.jsx";
 import GetInvolved from "./pages/GetInvolved.jsx";
+import Team from "./pages/Team.jsx";
 
 // Temporary page for routes we have not built yet (About, Projects, News, Gallery, Team, Get involved).
 function ComingSoon({ title }) {
@@ -38,6 +39,7 @@ export default function App() {
         <Route element={<News />} path="/news" />
         <Route element={<Gallery />} path="/gallery" />
         <Route element={<GetInvolved />} path="/get-involved" />
+        <Route element={<Team />} path="/team" />
         {upcoming.map(([path, title]) => (
           <Route
             key={path}

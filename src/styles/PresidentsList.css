@@ -1,0 +1,143 @@
+.presidents__group {
+  display: grid;
+  grid-template-columns: 3fr 9fr;
+  gap: 48px;
+  padding: 40px 0;
+  border-top: 1px solid var(--line);
+}
+
+/* Decade label stays in view while you read its rows (desktop) */
+.presidents__decade {
+  position: sticky;
+  top: 112px;
+  align-self: start;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 32px;
+  color: var(--blue-700);
+}
+
+.presidents__count {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0;
+  color: var(--muted);
+}
+
+.presidents__rows {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.presidents__row {
+  display: grid;
+  grid-template-columns: 150px 1fr auto 64px;
+  gap: 20px;
+  align-items: baseline;
+  padding: 16px;
+  margin: 0 -16px 0 -20px; /* pulls the row out so names line up with the heading (4px border) */
+  border-radius: 6px;
+  border-left: 4px solid transparent;
+  transition: background-color 0.25s;
+}
+
+.presidents__row:hover {
+  background: var(--blue-50);
+}
+
+.presidents__years {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--blue-600);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.presidents__who {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.presidents__name {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.presidents__name--unknown {
+  font-weight: 400;
+  font-style: italic;
+  color: var(--muted);
+}
+.presidents__theme {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.presidents__tag {
+  padding: 3px 12px;
+  border-radius: 999px;
+  background: var(--gold-500);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.presidents__number {
+  font-size: 13px;
+  color: var(--muted);
+  text-align: right;
+  white-space: nowrap;
+}
+
+/* The sitting president stands out */
+.presidents__row.is-current {
+  background: var(--blue-50);
+  border-left-color: var(--gold-500);
+}
+.presidents__row.is-current .presidents__name {
+  color: var(--blue-900);
+}
+
+@media (max-width: 900px) {
+  .presidents__group {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 32px 0;
+  }
+  .presidents__decade {
+    position: static;
+    flex-direction: row;
+    align-items: baseline;
+    justify-content: space-between;
+    font-size: 28px;
+  }
+
+  .presidents__row {
+    grid-template-columns: 1fr auto;
+    gap: 2px 16px;
+    padding: 14px 12px;
+    margin: 0 -12px 0 -16px;
+  }
+  .presidents__years {
+    grid-column: 1;
+    grid-row: 1;
+    font-size: 14px;
+  }
+  .presidents__number {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .presidents__who {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+  .presidents__tag {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    justify-self: start;
+    margin-top: 6px;
+  }
+}
