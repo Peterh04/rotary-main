@@ -49,7 +49,7 @@ export default function Header() {
         </nav>
 
         <Button to="/get-involved" className="header__cta">
-          Get involved
+          Contact us
         </Button>
 
         <button

@@ -8,5 +8,24 @@
   border-bottom: 1px solid var(--line);
 }
 
-.partners-strip__label { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--blue-600); }
-.partners-strip__list { display: flex; flex-wrap: wrap; gap: 12px 40px; font-size: 15px; font-weight: 600; color: var(--muted); }
+.patner_img {
+  width: 8rem;
+  height: 6rem;
+}
+
+.partners-strip__label {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--blue-600);
+}
+.partners-strip__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 40px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--muted);
+}

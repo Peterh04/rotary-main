@@ -1,0 +1,55 @@
+/* ---------- Get involved page layout (form and field styles live in their components) ---------- */
+
+.gi-section {
+  padding-bottom: 120px;
+}
+
+.gi-layout {
+  display: grid;
+  grid-template-columns: 5fr 6fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.gi-ways {
+  margin-top: 40px;
+}
+.gi-ways > :first-child .focus-row {
+  border-top: 0;
+  padding-top: 0;
+}
+.gi-ways > :last-child .focus-row {
+  border-bottom: 1px solid var(--line);
+}
+
+.gi-visit {
+  margin-top: 56px;
+}
+.gi-visit__address {
+  margin-bottom: 16px;
+  font-style: normal;
+  color: var(--muted);
+}
+
+.gi-form-panel {
+  padding: 48px;
+  border-radius: 8px;
+  background: var(--blue-50);
+  border-top: 4px solid var(--gold-500);
+}
+.gi-form-panel__form {
+  margin-top: 32px;
+}
+
+@media (max-width: 900px) {
+  .gi-section {
+    padding-bottom: 72px;
+  }
+  .gi-layout {
+    grid-template-columns: 1fr;
+    gap: 56px;
+  }
+  .gi-form-panel {
+    padding: 32px 24px;
+  }
+}

@@ -48,6 +48,7 @@ export default function News() {
                   variant="card"
                   {...story}
                   to={`/news#${story.slug}`}
+                  page={story.page}
                 />
               </Reveal>
             ))}

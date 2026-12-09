@@ -7,6 +7,11 @@ import Neonatal from "../assets/neonatal.png";
 import ExamSets from "../assets/exam.png";
 import TreePlanting from "../assets/treePlanting.png";
 import Care from "../assets/care.png";
+import Dfcu from "../assets/dfcu.png";
+import Centenary from "../assets/centenary.webp";
+import Next from "../assets/next.png";
+import HassfurtRotary from "../assets/1078_hassfurt.png";
+
 import HeroVideo from "../assets/hero.mp4";
 
 export const hero = {
@@ -144,9 +149,20 @@ export const team = [
 ];
 
 export const partners = [
-  "DFCU Bank",
-  "Centenary Bank",
-  "Hotel Next",
-  "Rotary Club of Hassfurt, Germany",
-  "Rotaract Club of Masaka",
+  {
+    name: "DFCU Bank",
+    img: Dfcu,
+  },
+  {
+    name: "Centenary Bank",
+    img: Centenary,
+  },
+  {
+    name: "Hotel Next",
+    img: Next,
+  },
+  {
+    name: "Rotary Club of Hassfurt, Germany",
+    img: HassfurtRotary,
+  },
 ];

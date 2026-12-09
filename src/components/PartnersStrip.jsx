@@ -7,7 +7,10 @@ export default function PartnersStrip({ label = "Working with", partners }) {
       <p className="partners-strip__label">{label}</p>
       <ul className="partners-strip__list">
         {partners.map((partner) => (
-          <li key={partner}>{partner}</li>
+          <li key={partner}>
+            <img src={partner.img} alt={partner.name} className="patner_img" />
+            {/* <p>{partner.name}</p> */}
+          </li>
         ))}
       </ul>
     </div>
