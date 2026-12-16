@@ -4,6 +4,10 @@ import Water from "../assets/water.png";
 import NewBorn from "../assets/new_born.png";
 import Bed from "../assets/bed.png";
 import Exam from "../assets/exam.png";
+import bulletin1 from "../assets/bulletin1.png";
+import bulletin2 from "../assets/bulletin2.png";
+import bulletin3 from "../assets/bulletin3.png";
+
 
 export const newsIntro = {
   eyebrow: "What’s new",
@@ -25,7 +29,7 @@ export const allNews = [
     category: "Club",
     date: "9 June 2026",
     title: "Sotius Ssegawa installed as 42nd president",
-    image: sotiusSsegewa,
+    image: bulletin1,
     imageAlt: "Club members gathered together",
     page: 4,
   },
@@ -34,7 +38,7 @@ export const allNews = [
     category: "Water & sanitation",
     date: "Rotary year 2026/27",
     title: "Six city schools to get clean water",
-    image: Water,
+    image: bulletin2,
     imageAlt: "A volunteer planting saplings",
     page: 4,
   },
