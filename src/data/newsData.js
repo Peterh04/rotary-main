@@ -4,9 +4,9 @@ import Water from "../assets/water.png";
 import NewBorn from "../assets/new_born.png";
 import Bed from "../assets/bed.png";
 import Exam from "../assets/exam.png";
-import Bulletin1 from "../assets/bulletin1.png";
-import Bulletin2 from "../assets/bulletin2.png";
-import bulletin3 from "../assets/bulletin3.png";
+import Bulletin1 from "../assets/bulletin1.jpg";
+import Bulletin2 from "../assets/bulletin2.jpg";
+import bulletin3 from "../assets/bulletin3.jpg";
 
 
 export const newsIntro = {
