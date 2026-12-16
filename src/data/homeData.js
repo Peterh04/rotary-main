@@ -12,7 +12,7 @@ import Centenary from "../assets/centenary.webp";
 import Next from "../assets/next.png";
 import HassfurtRotary from "../assets/1078_hassfurt.png";
 import Hassfurt from "../assets/hasfurt.png";
-import Hotel from "../assets/hotel.png";
+import Hotel from "../assets/hotel1.png";
 
 import HeroVideo from "../assets/hero.mp4";
 
