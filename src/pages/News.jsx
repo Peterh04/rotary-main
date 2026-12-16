@@ -27,12 +27,7 @@ export default function News() {
 
       <section className="news-list">
         <div className="container">
-          <FilterChips
-            label="Filter news by category"
-            options={newsCategories}
-            value={category}
-            onChange={setCategory}
-          />
+          
           <p className="visually-hidden" aria-live="polite">
             Showing {visible.length} stories
           </p>
