@@ -12,6 +12,7 @@ import Centenary from "../assets/centenary.webp";
 import Next from "../assets/next.png";
 import HassfurtRotary from "../assets/1078_hassfurt.png";
 import Hassfurt from "../assets/hasfurt.png";
+import Hotel from "../assets/hotel.png";
 
 import HeroVideo from "../assets/hero.mp4";
 
@@ -160,7 +161,7 @@ export const partners = [
   },
   {
     name: "Hotel Next",
-    img: Next,
+    img: Hotel,
   },
   {
     name: "Rotary Club of Hassfurt, Germany",
