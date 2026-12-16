@@ -38,22 +38,5 @@ export const allNews = [
     imageAlt: "A volunteer planting saplings",
     page: 4,
   },
-  {
-    slug: "newborn-unit-equipment",
-    category: "Health",
-    date: "19 December 2025",
-    title: "New equipment for the newborn unit",
-    image: NewBorn,
-    imageAlt: "Volunteers on a project day",
-    page: 4,
-  },
-  {
-    slug: "medical-camp-kyabakuza",
-    category: "Health",
-    date: "30 November 2025",
-    title: "Free medical camp reaches more than 600 residents",
-    image: "/images/vest2.jpg",
-    imageAlt: "Volunteers at a community day",
-    page: 4,
-  },
+  
 ];
