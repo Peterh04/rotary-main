@@ -42,5 +42,5 @@ export const allNews = [
     imageAlt: "A volunteer planting saplings",
     page: 4,
   },
-  
+  { slug: 'newborn-unit-equipment', category: 'Health', date: '19 December 2025', title: 'New equipment for the newborn unit', image: bulletin3, imageAlt: 'Volunteers on a project day', page : 4,},
 ];
