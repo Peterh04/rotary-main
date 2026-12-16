@@ -6,7 +6,7 @@ import Bed from "../assets/bed.png";
 import Exam from "../assets/exam.png";
 import Bulletin1 from "../assets/bulletin1.jpg";
 import Bulletin2 from "../assets/bulletin2.jpg";
-import bulletin3 from "../assets/bulletin3.jpg";
+import Bulletin3 from "../assets/bulletin3.jpg";
 
 
 export const newsIntro = {
@@ -42,5 +42,5 @@ export const allNews = [
     imageAlt: "A volunteer planting saplings",
     page: 4,
   },
-  { slug: 'newborn-unit-equipment', category: 'Health', date: '19 December 2025', title: 'New equipment for the newborn unit', image: bulletin3, imageAlt: 'Volunteers on a project day', page : 4,},
+  { slug: 'newborn-unit-equipment', category: 'Health', date: '19 December 2025', title: 'New equipment for the newborn unit', image: Bulletin3, imageAlt: 'Volunteers on a project day', page : 4,},
 ];
