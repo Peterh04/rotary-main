@@ -11,6 +11,7 @@ import Dfcu from "../assets/dfcu.png";
 import Centenary from "../assets/centenary.webp";
 import Next from "../assets/next.png";
 import HassfurtRotary from "../assets/1078_hassfurt.png";
+import Hassfurt from "../assets/hassfurt.png";
 
 import HeroVideo from "../assets/hero.mp4";
 
