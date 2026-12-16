@@ -164,6 +164,6 @@ export const partners = [
   },
   {
     name: "Rotary Club of Hassfurt, Germany",
-    img: HassfurtRotary,
+    img: Hassfurt,
   },
 ];
