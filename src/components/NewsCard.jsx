@@ -30,7 +30,7 @@ export default function NewsCard({
           <img src={image} alt={imageAlt || title} loading="lazy" />
         </div>
         <div>
-         < p className="news-card__category">{category}</p>
+         <p className="news-card__category">{category}</p>
           <h3 className="news-card__title">{title}</h3>
           <p className="news-card__date">{date}</p>
         </div>
