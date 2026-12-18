@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import Button from "../components/Button.jsx";
 import { site, navLinks } from "../data/siteData.js";
-import rotaryIcon from "../assets/rotary.svg";
+import rotaryIcon from "../assets/Rotary.png";
 import "../styles/Header.css";
 
 export default function Header() {

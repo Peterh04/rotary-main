@@ -13,6 +13,7 @@ import Next from "../assets/next.png";
 import HassfurtRotary from "../assets/1078_hassfurt.png";
 import Hassfurt from "../assets/hasfurt.png";
 import Hotel from "../assets/hotel1.png";
+import Rotaract from "../assets/Rotaract.png";
 
 import HeroVideo from "../assets/hero.mp4";
 
@@ -166,5 +167,9 @@ export const partners = [
   {
     name: "Rotary Club of Hassfurt, Germany",
     img: Hassfurt,
+  },
+  {
+    name: "Rotract Club of Masaka",
+    img: Rotaract,
   },
 ];
